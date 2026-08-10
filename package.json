@@ -1,0 +1,22 @@
+{
+  "name": "voidlab-space",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "content:manifest": "node scripts/generate-content-manifest.mjs",
+    "predev": "npm run content:manifest",
+    "prebuild": "npm run content:manifest",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "highlight.js": "^11.11.1",
+    "markdown-it": "^14.1.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.2",
+    "vite": "^7.1.0"
+  }
+}
