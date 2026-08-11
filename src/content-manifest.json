@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-08-10T14:24:35.871Z",
+  "generatedAt": "2026-08-11T10:29:01.814Z",
   "spaces": [
     {
       "slug": "agent-cookbook",
@@ -882,9 +882,9 @@
           "fileName": "00-space-intro.md",
           "title": "初识 WorkBuddy：从回答问题到交付结果",
           "slug": "workbuddy-space-intro",
-          "summary": "WorkBuddy 不只是会聊天的 AI，而是面向真实工作的智能体工作台。它的关键变化，在于把需求推进到可交付结果。",
-          "readMinutes": 10,
-          "coverPath": "http://142.248.136.161/uploads/20260803081218-ecbec640-8adf-45ea-9ba8-b3e57a8ea31e.jpg"
+          "summary": "WorkBuddy 面向真实工作任务，重点在于将目标、资料、工具与交付结果串成一条可以检查的任务链。",
+          "readMinutes": 7,
+          "coverPath": "../../../assets/knowledge/workbuddy/workbuddy-first-look-cover-v2.png"
         },
         {
           "spaceSlug": "workbuddy",
