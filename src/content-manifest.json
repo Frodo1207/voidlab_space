@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-08-12T12:25:22.534Z",
+  "generatedAt": "2026-08-12T14:37:00.539Z",
   "spaces": [
     {
       "slug": "agent-cookbook",
@@ -973,7 +973,7 @@
           "fileName": "02-modes-overview.md",
           "title": "三种模式：日常办公 / 代码开发 / 设计创意怎么选",
           "slug": "workbuddy-modes-overview",
-          "summary": "模式不是装饰，而是任务预设。先选对模式，再决定技能、模型和工作方式。",
+          "summary": "先按任务类型选择工作模式，再决定用 Ask、Plan 或 Craft 开始执行。",
           "readMinutes": 7,
           "coverPath": ""
         },
