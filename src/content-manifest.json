@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-08-12T11:54:43.133Z",
+  "generatedAt": "2026-08-12T12:25:22.534Z",
   "spaces": [
     {
       "slug": "agent-cookbook",
@@ -960,8 +960,8 @@
           "fileName": "01-permissions-and-workspace.md",
           "title": "权限模型与工作区：默认权限 vs 完全访问",
           "slug": "workbuddy-permissions-and-workspace",
-          "summary": "先把边界设对：工作区是内容边界，权限是行为边界。默认权限可控，完全访问高效但高风险。",
-          "readMinutes": 8,
+          "summary": "理解工作区与权限的区别，为 WorkBuddy 划清资料范围和操作边界。",
+          "readMinutes": 6,
           "coverPath": ""
         },
         {
