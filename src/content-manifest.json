@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-08-12T15:46:18.614Z",
+  "generatedAt": "2026-08-12T17:09:48.067Z",
   "spaces": [
     {
       "slug": "agent-cookbook",
@@ -999,7 +999,7 @@
           "fileName": "04-ui-and-workflow.md",
           "title": "主界面、工作区与任务流：从三个区域理解 WorkBuddy",
           "slug": "workbuddy-ui-and-workflow",
-          "summary": "左侧管任务，中间下指令，右侧看产物。看懂这三块，你就能判断任务在不在正确轨道上。",
+          "summary": "左侧管任务，中间下指令，右侧看产物。看懂这三块，就能判断任务是否在正确轨道上。",
           "readMinutes": 8,
           "coverPath": ""
         },
