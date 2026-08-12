@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-08-10T14:24:35.871Z",
+  "generatedAt": "2026-08-12T11:54:43.133Z",
   "spaces": [
     {
       "slug": "agent-cookbook",
@@ -947,9 +947,9 @@
           "fileName": "00-install-login.md",
           "title": "安装与登录：从 0 到可用",
           "slug": "workbuddy-install-and-login",
-          "summary": "先解决最小可用：下载、安装、登录与版本更新，不在第一步引入多余复杂性。",
+          "summary": "完成 WorkBuddy 的下载、安装、登录与版本更新，并提前避开常见问题。",
           "readMinutes": 7,
-          "coverPath": "http://142.248.136.161/uploads/20260804091630-ec3549d8-ed7c-4a24-80a8-b5a156bc4b08.jpg"
+          "coverPath": "../../../assets/knowledge/workbuddy/install-login/workbuddy-install-cover.jpg"
         },
         {
           "spaceSlug": "workbuddy",
