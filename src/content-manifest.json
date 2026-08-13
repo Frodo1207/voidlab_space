@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-08-12T17:09:48.067Z",
+  "generatedAt": "2026-08-13T05:01:47.652Z",
   "spaces": [
     {
       "slug": "agent-cookbook",
@@ -1012,7 +1012,7 @@
           "fileName": "05-concept-alignment.md",
           "title": "核心概念对齐：专家 / Skill / 连接器",
           "slug": "workbuddy-concept-alignment",
-          "summary": "用更统一的语言理解 WorkBuddy：专家更像预封装 Agent，Skill 是流程模板，连接器是可调用外部能力。",
+          "summary": "理解专家、Skill 和连接器分别解决什么问题，以及它们怎样在同一个任务里协作。",
           "readMinutes": 8,
           "coverPath": ""
         },
