@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-08-10T14:24:35.871Z",
+  "generatedAt": "2026-08-13T07:04:22.053Z",
   "spaces": [
     {
       "slug": "agent-cookbook",
@@ -883,7 +883,7 @@
           "title": "初识 WorkBuddy：从回答问题到交付结果",
           "slug": "workbuddy-space-intro",
           "summary": "WorkBuddy 不只是会聊天的 AI，而是面向真实工作的智能体工作台。它的关键变化，在于把需求推进到可交付结果。",
-          "readMinutes": 10,
+          "readMinutes": 6,
           "coverPath": "http://142.248.136.161/uploads/20260803081218-ecbec640-8adf-45ea-9ba8-b3e57a8ea31e.jpg"
         },
         {
@@ -947,9 +947,9 @@
           "fileName": "00-install-login.md",
           "title": "安装与登录：从 0 到可用",
           "slug": "workbuddy-install-and-login",
-          "summary": "先解决最小可用：下载、安装、登录与版本更新，不在第一步引入多余复杂性。",
+          "summary": "完成 WorkBuddy 的下载、安装、登录与版本更新，并提前避开常见问题。",
           "readMinutes": 7,
-          "coverPath": "http://142.248.136.161/uploads/20260804091630-ec3549d8-ed7c-4a24-80a8-b5a156bc4b08.jpg"
+          "coverPath": "../../../assets/knowledge/workbuddy/install-login/workbuddy-install-cover.jpg"
         },
         {
           "spaceSlug": "workbuddy",
@@ -960,8 +960,8 @@
           "fileName": "01-permissions-and-workspace.md",
           "title": "权限模型与工作区：默认权限 vs 完全访问",
           "slug": "workbuddy-permissions-and-workspace",
-          "summary": "先把边界设对：工作区是内容边界，权限是行为边界。默认权限可控，完全访问高效但高风险。",
-          "readMinutes": 8,
+          "summary": "理解工作区与权限的区别，为 WorkBuddy 划清资料范围和操作边界。",
+          "readMinutes": 6,
           "coverPath": ""
         },
         {
@@ -973,7 +973,7 @@
           "fileName": "02-modes-overview.md",
           "title": "三种模式：日常办公 / 代码开发 / 设计创意怎么选",
           "slug": "workbuddy-modes-overview",
-          "summary": "模式不是装饰，而是任务预设。先选对模式，再决定技能、模型和工作方式。",
+          "summary": "先按任务类型选择工作模式，再决定用 Ask、Plan 或 Craft 开始执行。",
           "readMinutes": 7,
           "coverPath": ""
         },
@@ -986,7 +986,7 @@
           "fileName": "03-model-and-cost.md",
           "title": "模型与成本：Auto / Max / 积分机制怎么控",
           "slug": "workbuddy-model-and-cost",
-          "summary": "模型选择影响质量、上下文和消耗。先建立成本感，再决定什么时候该开 Max。",
+          "summary": "模型选择会影响质量、上下文和消耗。先建立成本感，再决定什么时候该开 Max。",
           "readMinutes": 8,
           "coverPath": ""
         },
@@ -999,7 +999,7 @@
           "fileName": "04-ui-and-workflow.md",
           "title": "主界面、工作区与任务流：从三个区域理解 WorkBuddy",
           "slug": "workbuddy-ui-and-workflow",
-          "summary": "左侧管任务，中间下指令，右侧看产物。看懂这三块，你就能判断任务在不在正确轨道上。",
+          "summary": "左侧管任务，中间下指令，右侧看产物。看懂这三块，就能判断任务是否在正确轨道上。",
           "readMinutes": 8,
           "coverPath": ""
         },
@@ -1012,7 +1012,7 @@
           "fileName": "05-concept-alignment.md",
           "title": "核心概念对齐：专家 / Skill / 连接器",
           "slug": "workbuddy-concept-alignment",
-          "summary": "用更统一的语言理解 WorkBuddy：专家更像预封装 Agent，Skill 是流程模板，连接器是可调用外部能力。",
+          "summary": "理解专家、Skill 和连接器分别解决什么问题，以及它们怎样在同一个任务里协作。",
           "readMinutes": 8,
           "coverPath": ""
         },
