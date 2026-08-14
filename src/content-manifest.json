@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-08-10T14:24:35.871Z",
+  "generatedAt": "2026-08-14T05:13:46.202Z",
   "spaces": [
     {
       "slug": "agent-cookbook",
@@ -1169,7 +1169,7 @@
           "title": "Skill 设计：把一次成功蒸馏为可执行 Skill",
           "slug": "workbuddy-skill-distillation",
           "summary": "Skill 的价值不是省几句话，而是让产物结构稳定、流程可复现、边界可控。",
-          "readMinutes": 1,
+          "readMinutes": 2,
           "coverPath": "http://142.248.136.161/uploads/20260803070231-a565efbf-5d70-4c86-9ea4-63f7ada066ae.jpg"
         },
         {
