@@ -29,9 +29,11 @@ status: "published"
 |**可观测**|能不能知道这次是否执行成功、失败在哪|
 |**失败回退**|出错以后任务还能不能继续|
 |**幂等性**|重跑是否会重复发送、创建或写入|
+
 自动化上线前，把这五项检查一遍，通常能提前发现大部分长期运行的问题。
+
 ![自动化可靠性检查](../../../assets/knowledge/workbuddy/system/automation-reliability/01-reliability-check.png)
----
+
 ## 一条可靠的自动化怎么设计
 
 ### 输入：先把入口说明白
@@ -86,9 +88,9 @@ fallback_used:
 | 连接器读取失败 | 改用文件输入继续处理 |
 
 这样即使自动化中间失败，已经完成的工作也不会全部丢失。
+
 ![自动化失败处理方式](../../../assets/knowledge/workbuddy/system/automation-reliability/02-failure-handling.png)
 
----
 ## 重跑时避免重复执行
 
 自动化任务可能因为失败、重试或人工操作再次运行。
@@ -103,7 +105,7 @@ fallback_used:
 
 > `日期 + 任务名`
 
-执行写入前先检查对应结果是否已经存在，再决定跳过、更新还是生成新版本。原稿也建议通过 `run_id`、唯一键和写入前检查来避免重复操作。
+执行写入前先检查对应结果是否已经存在，再决定跳过、更新还是生成新版本。
 
 ## 可复用模板A：自动化设计卡
 
@@ -143,12 +145,9 @@ fallback_used:
 
 如果这些内容还很难写清楚，说明流程可能还没有稳定到适合长期自动运行。
 
----
-
 ## 可复用模板B：自动化前的稳定性检查
 
 也可以先让 WorkBuddy 帮你检查现有流程。
-
 ```
 目标：
 检查当前工作流是否已经适合自动化，并整理出自动化设计卡和风险项。
@@ -171,8 +170,11 @@ fallback_used:
 
 在关键风险没有解决前，不直接设置自动执行。
 ```
+
 ![自动化任务配置](../../../assets/knowledge/workbuddy/system/automation-reliability/04-automation-config.png)
+
 ![自动化任务运行结果](../../../assets/knowledge/workbuddy/system/automation-reliability/05-automation-result.png)
+
 ## 可复用模板C：自动化运行日志（run_log.md）
 
 ```md
