@@ -166,6 +166,10 @@ for (const fullPath of files) {
   const [spaceSlug = "default"] = relativeSegments;
   const { frontmatter, body } = parseFrontmatter(raw);
 
+  if (frontmatter.status?.toLowerCase() === "draft") {
+    continue;
+  }
+
   if (relativeSegments.length === 2 && relativeSegments[1] === "_index.md") {
     spaceMeta.set(spaceSlug, {
       title: normalizeTitle(frontmatter.title || titleFromBody(body) || titleCaseWords(spaceSlug)),
