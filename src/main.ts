@@ -59,10 +59,16 @@ const rawFileLoaders = import.meta.glob("../content/entries/**/*.md", {
   import: "default"
 }) as Record<string, () => Promise<string>>;
 
-const assetFiles = import.meta.glob("../content/**/*.{png,jpg,jpeg,gif,webp,svg,avif}", {
-  import: "default",
-  eager: true
-}) as Record<string, string>;
+const assetFiles = import.meta.glob(
+  [
+    "../content/**/*.{png,jpg,jpeg,gif,webp,svg,avif}",
+    "!../content/**/_obsidian-inbox/**"
+  ],
+  {
+    import: "default",
+    eager: true
+  }
+) as Record<string, string>;
 
 const markdownCache = new Map<string, string>();
 const markdownPromiseCache = new Map<string, Promise<string>>();
@@ -583,6 +589,25 @@ function renderApp() {
       }
       const target = document.getElementById(targetId);
       target?.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+  });
+
+  app.querySelectorAll<HTMLButtonElement>(".md-copy-button").forEach((button) => {
+    button.addEventListener("click", async () => {
+      const code = button.parentElement?.querySelector("pre code")?.textContent ?? "";
+      if (!code) {
+        return;
+      }
+
+      try {
+        await navigator.clipboard.writeText(code);
+        button.textContent = "已复制";
+        window.setTimeout(() => {
+          button.textContent = "复制";
+        }, 1400);
+      } catch {
+        button.textContent = "复制失败";
+      }
     });
   });
 

@@ -537,6 +537,7 @@ code {
 
 .markdown-entry .md-codeblock {
   margin: 1rem 0 1.3rem;
+  position: relative;
 }
 
 .markdown-entry .md-codeblock[data-lang]::before {
@@ -548,6 +549,26 @@ code {
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--muted);
+}
+
+.markdown-entry .md-copy-button {
+  position: absolute;
+  top: 0.65rem;
+  right: 0.65rem;
+  z-index: 1;
+  padding: 0.3rem 0.6rem;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.9);
+  color: var(--muted);
+  font: inherit;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.markdown-entry .md-copy-button:hover {
+  border-color: #b8b1a4;
+  color: var(--ink);
 }
 
 .markdown-entry table {
@@ -575,6 +596,18 @@ code {
   height: auto;
   margin: 1.25rem auto;
   border: 1px solid var(--line);
+}
+
+.markdown-entry p:has(> img:only-child) {
+  margin: 0.85rem 0;
+}
+
+.markdown-entry p:has(> img:only-child) img {
+  margin: 0 auto;
+}
+
+.markdown-entry p:has(> img:only-child) + p:has(> img:only-child) {
+  margin-top: -0.35rem;
 }
 
 .toc-panel {

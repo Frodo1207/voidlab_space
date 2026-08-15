@@ -28,7 +28,8 @@ markdown.renderer.rules.fence = (tokens, idx, options, env, self) => {
   const token = tokens[idx];
   const lang = (token.info || "").trim().split(/\s+/)[0];
   const rendered = originalFenceRule(tokens, idx, options, env, self);
-  return `<div class="md-codeblock" data-lang="${markdown.utils.escapeHtml(lang)}">${rendered}</div>`;
+  const langAttribute = lang ? ` data-lang="${markdown.utils.escapeHtml(lang)}"` : "";
+  return `<div class="md-codeblock"${langAttribute}><button type="button" class="md-copy-button" aria-label="复制代码块内容">复制</button>${rendered}</div>`;
 };
 
 function slugifyHeading(value: string) {
